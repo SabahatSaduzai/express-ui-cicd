@@ -6,3 +6,4 @@ if (require.main === module) {
   app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
 }
 module.exports = app;
+app.get('/health', (req, res) => { res.status(200).json({ healthy: true, timestamp: new Date().toISOString() }); });
