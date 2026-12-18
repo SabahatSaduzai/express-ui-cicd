@@ -4,5 +4,5 @@
   "main": "index.js",
   "scripts": { 
   "start": "node index.js", 
-  "test": "node --test --test-force-exit"
+  "test": "node --test --test-force-exit"},
   "dependencies": { "express": "^4.21.0" }}
